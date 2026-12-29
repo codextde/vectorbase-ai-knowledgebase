@@ -1,3 +1,14 @@
+> [!WARNING]
+> **VectorBase is no longer maintained and has known, unfixed security holes. Don't run it on a public server.**
+>
+> - **SSRF ([#3](https://github.com/codextde/vectorbase-ai-knowledgebase/issues/3)):** the website crawler and the sitemap import fetch any URL a signed-in user enters, including internal addresses such as `169.254.169.254`. The content can then be read through the chat. Sign-up is open and doesn't verify the email address.
+> - **Unprotected cron endpoints ([#1](https://github.com/codextde/vectorbase-ai-knowledgebase/issues/1)):** `/api/process` and `/api/cron/auto-retrain` need no login unless `CRON_SECRET` is set.
+> - **AI costs ([#2](https://github.com/codextde/vectorbase-ai-knowledgebase/issues/2)):** callers of `/api/v1/chat` choose the model and `max_tokens`.
+>
+> If you run your own copy, take it offline or close these first: block private, loopback and link-local addresses for every server-side request, including redirects, and restrict sign-up.
+>
+> The hosted version at vectorbase.dev was shut down on 29 December 2026. There will be no fixes or support.
+
 <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/f4b1219c-3579-4afb-a57a-dafb1e48c642" />
 
 # VectorBase

@@ -1,5 +1,7 @@
 # Security Policy
 
+> **This project is archived and no longer maintained.** Reports are no longer handled and `security@vectorbase.dev` does not receive mail. Known open holes are listed at the top of the [README](README.md).
+
 ## Supported Versions
 
 | Version | Supported          |
